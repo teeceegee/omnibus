@@ -1,0 +1,138 @@
+{
+  "course": "Northern Vietnamese Travel Vocabulary & Mnemonics",
+  "learner": "TCG",
+  "dialect": "Northern Vietnamese (Hanoi)",
+  "last_updated": "2026-11-28T18:03:00Z",
+  "stage_1": [
+    {
+      "id": 1,
+      "english": "Hello",
+      "vietnamese": "Xin chào",
+      "phonetic_guide": "Sin chow",
+      "mnemonic_hook": "A sin-free Chow Chow dog saying 'Sin chow'.",
+      "notes": "Standard polite greeting."
+    },
+    {
+      "id": 2,
+      "english": "Goodbye",
+      "vietnamese": "Tạm biệt",
+      "phonetic_guide": "Tam biet",
+      "mnemonic_hook": "A Scottish Tam o' Shanter hat waving goodbye ('Tam biet').",
+      "notes": "Standard farewell."
+    },
+    {
+      "id": 3,
+      "english": "Thank you",
+      "vietnamese": "Cảm ơn",
+      "phonetic_guide": "Cam urn",
+      "mnemonic_hook": "A camera sitting on an urn ('Cam urn').",
+      "notes": "Standard expression of thanks."
+    },
+    {
+      "id": 4,
+      "english": "Excuse me / Sorry",
+      "vietnamese": "Xin lỗi",
+      "phonetic_guide": "Sin loy",
+      "mnemonic_hook": "appoLOIgies ('lỗi' -> loy) paired with 'Sin'.",
+      "notes": "Used both to apologise and politely get someone's attention."
+    },
+    {
+      "id": 5,
+      "english": "Yes",
+      "vietnamese": "Vâng",
+      "phonetic_guide": "Vung",
+      "mnemonic_hook": "A deep gong sounding 'Vung'.",
+      "notes": "Polite Northern Vietnamese affirmation."
+    },
+    {
+      "id": 6,
+      "english": "No / Not / Question tag",
+      "vietnamese": "Không",
+      "phonetic_guide": "Comb",
+      "mnemonic_hook": "A comb ('Không') — also paired with King Kong in Stage 2.",
+      "notes": "Used for 'no', negating verbs/adjectives, and at the end of yes/no questions."
+    },
+    {
+      "id": 7,
+      "english": "No problem / You're welcome",
+      "vietnamese": "Không có gì",
+      "phonetic_guide": "Comb cosy",
+      "mnemonic_hook": "Feeling cosy with a comb ('Comb cosy').",
+      "notes": "Literally 'nothing at all'; standard reply to 'cảm ơn'."
+    },
+    {
+      "id": 8,
+      "english": "Do you speak English?",
+      "vietnamese": "Bạn có nói tiếng Anh không?",
+      "phonetic_guide": "Ban core noy tieng anh comb",
+      "mnemonic_hook": "Banned from speaking ('Bạn'), holding an apple core ('có'), making noise ('nói'), mentioning The English language ('tiếng'), Queen Anne ('Anh'), and a comb ('không').",
+      "notes": "Synthesised phrase combining individual building-block hooks."
+    }
+  ],
+  "stage_2": [
+    {
+      "id": 1,
+      "english": "Delicious",
+      "vietnamese": "Ngon",
+      "phonetic_guide": "un-gawn / none",
+      "mnemonic_hook": "Old Man Steptoe's 'un-gawn' flipped to delicious (or hearing 'none' on Google Translate and discovering it's delicious).",
+      "notes": "Initial 'ng' is a velar nasal (like the end of 'sing'); level tone."
+    },
+    {
+      "id": 2,
+      "english": "Water",
+      "vietnamese": "Nước",
+      "phonetic_guide": "n uh-er k (clipped k)",
+      "mnemonic_hook": "Someone from Ashington saying 'no' + clipped 'k' while refusing water.",
+      "notes": "Rising tone (sắc); final 'c' is unreleased/clipped."
+    },
+    {
+      "id": 3,
+      "english": "Ice",
+      "vietnamese": "Đá",
+      "phonetic_guide": "Ta-da!",
+      "mnemonic_hook": "An ice skater finishing a routine with 'Ta-da!'.",
+      "notes": "Barred 'Đ' is pronounced like a hard English 'd'; rising tone."
+    },
+    {
+      "id": 4,
+      "english": "Black coffee",
+      "vietnamese": "Cà phê đen",
+      "phonetic_guide": "ca feh den",
+      "mnemonic_hook": "First syllable of 'ca'fe + clipped 'feh' + a dark cave ('den').",
+      "notes": "'Cà' has a falling tone; 'ph' is an 'f' sound; 'ê' is a tight, short 'eh'."
+    },
+    {
+      "id": 5,
+      "english": "Not spicy",
+      "vietnamese": "Không cay",
+      "phonetic_guide": "Kong cay",
+      "mnemonic_hook": "Saying 'No!' to King Kong ('không') + the start of Cayenne ('cay').",
+      "notes": "'Không' negates adjectives/verbs; both syllables have a flat/level tone."
+    },
+    {
+      "id": 6,
+      "english": "The bill (to settle up)",
+      "vietnamese": "Tính tiền",
+      "phonetic_guide": "teen tee-en",
+      "mnemonic_hook": "Teen Tee-en — Bill is a teenager holding a golf tee.",
+      "notes": "Used when asking a waiter to calculate and settle the bill at a table."
+    }
+  ],
+  "additional_notes": [
+    {
+      "english": "Invoice / formal receipt",
+      "vietnamese": "Hóa đơn",
+      "phonetic_guide": "hwa dern",
+      "mnemonic_hook": null,
+      "notes": "Refers to the physical/electronic VAT or itemised receipt itself, distinct from 'tính tiền' (settling the bill)."
+    },
+    {
+      "english": "Iced coffee with condensed milk",
+      "vietnamese": "Cà phê sữa đá",
+      "phonetic_guide": "ca feh sua da",
+      "mnemonic_hook": null,
+      "notes": "Reference only; TCG prefers black unsweetened coffee ('cà phê đen')."
+    }
+  ]
+}
